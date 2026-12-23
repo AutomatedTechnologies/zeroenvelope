@@ -1,0 +1,32 @@
+{
+  "_draft": {
+    "build_id": 100,
+    "census": "0171",
+    "note": "Staged JavaDistro catalogue entry. sizeBytes/sha256/downloadURL/datePublished/buildNotes filled at publish from CI artifact bytes, never invented. Publish: python3 ~/workspace/padcheck-build/publish/publish.py with Justin present for GitHub write cards.",
+    "prepared": "2026-12-21",
+    "status": "STAGED \u2014 NOT PUBLISHED"
+  },
+  "audit": {
+    "complete": false,
+    "disassembled": false,
+    "recompiled": false,
+    "scanned": false
+  },
+  "buildNotes": null,
+  "bundleId": "com.detroitautomationacademy.zeroenvelope",
+  "category": "Finance",
+  "datePublished": null,
+  "description": "ZeroEnvelope is the Detroit Automation Academy's envelope / zero-based budgeting model for macOS: ZeroEnvelope.app (native Objective-C x86_64, macOS 10.15+). Income lands in Ready to Assign; every dollar is assigned to a category envelope until Ready to Assign reads zero; spending draws its envelope down and overspending shows negative; a FIFO Age of Money metric reports how long money sat before it was spent. Accounts, category groups, and a transaction register are included, and the window is interactive against labelled sample data. Local-first model only: no bank connections, no credentials, no money movement, nothing leaves the machine \u2014 a model for learning the method, not a banking product. YNAB is a trademark of its owner; ZeroEnvelope is not affiliated with or endorsed by YNAB, the reference is nominative, and no YNAB assets are included. Ad-hoc signed, not notarized \u2014 right-click Open on first launch. Source included in the download. Status testing.",
+  "downloadURL": null,
+  "iconURL": "https://detroitautomationacademy.com/store/icons/zeroenvelope.png",
+  "id": "zeroenvelope",
+  "license": "Academy License (revocable)",
+  "minMacOS": "10.15",
+  "name": "ZeroEnvelope",
+  "sha256": null,
+  "sizeBytes": null,
+  "sourceURL": "https://github.com/AutomatedTechnologies/zeroenvelope",
+  "status": "testing",
+  "tagline": "Envelope budgeting model \u2014 Ready to Assign, category envelopes, register, Age of Money. Local sample data, native, macOS 10.15+.",
+  "version": "0.1.0"
+}
